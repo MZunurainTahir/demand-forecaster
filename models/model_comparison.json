@@ -1,0 +1,56 @@
+{
+  "per_store_results": {
+    "Store_A": {
+      "Prophet": {
+        "MAE": 51.78,
+        "RMSE": 69.34,
+        "MAPE": 6.77
+      },
+      "XGBoost": {
+        "MAE": 38.21,
+        "RMSE": 52.05,
+        "MAPE": 5.08
+      }
+    },
+    "Store_B": {
+      "Prophet": {
+        "MAE": 43.98,
+        "RMSE": 61.28,
+        "MAPE": 9.41
+      },
+      "XGBoost": {
+        "MAE": 36.74,
+        "RMSE": 46.52,
+        "MAPE": 8.09
+      }
+    },
+    "Store_C": {
+      "Prophet": {
+        "MAE": 38.61,
+        "RMSE": 54.57,
+        "MAPE": 3.48
+      },
+      "XGBoost": {
+        "MAE": 57.78,
+        "RMSE": 66.29,
+        "MAPE": 5.24
+      }
+    }
+  },
+  "avg_mape": {
+    "Prophet": 6.55,
+    "XGBoost": 6.14
+  },
+  "best_approach": "XGBoost",
+  "feature_cols": [
+    "lag_1",
+    "lag_7",
+    "lag_14",
+    "rolling_mean_7",
+    "rolling_mean_14",
+    "day_of_week",
+    "month",
+    "day_of_year",
+    "is_promo"
+  ]
+}
